@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Unema</title>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Adrian Tumbev">
+    <meta name="description" content="Unema is a movie booking website.">
+    <meta name="keywords" content="Movie, Movie booking, Streaming, Streaming movies, Theater, Account, Create account">
+    <link rel="stylesheet" href="Unema_Style.css">
+    
+  </head>
+  <body>
+  
+  
+    <header>
+        <picture> 
+            <source class="imgLogo" srcset="Images\Unema logo2.webp" type="image/webp">
+            <img class="imgLogo" src="Images\Unema logo2.png" alt="Unema website logo">
+        </picture>
+        <nav id="top">
+            <ul class="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="reserve.html">Reserve</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+  
+  
+  
+    <main class="formBG">
+      <form class="formStyle" action="T00306260@mymtu.ie?subject=AccountInfo" method="post" enctype="text/plain">
+        <fieldset class="marginBot" id="firstFieldset">
+            <legend>New Account</legend>
+            <div>
+              <label for="name1">First Name:</label>
+              <input type="text" id="name1" name="name1" maxlength="25" >
+            </div>
+            
+            <div>
+              <label for="name2">Last Name:</label>
+              <input type="text" id="name2" name="name2" maxlength="25">
+            </div>
+            
+            <div>
+              <label for="age">Age:</label>
+              <input type="text" id="age" name="age" maxlength="3">
+            </div>
+            
+            <div>
+              <label for="emailadd">Email Address:</label>
+              <input type="email" id="emailadd" name="emailadd" maxlength="25">
+            </div>
+            
+            <div>
+              <label for="pass1">Create Password:</label>
+              <input type="password" id="pass1" name="pass1" maxlength="25">
+            </div>
+            
+            <div>
+              <label for="pass2">Confirm Password:</label>
+              <input type="password" id="pass2" name="pass2" maxlength="25">
+            </div>
+        </fieldset>
+        
+        <fieldset class="marginBot">
+            <legend>Preferences</legend>
+            
+            <div>
+                <label>Select your prefered genres</label>
+            </div>
+            <div>
+              <input type="checkbox" id="genredrama" name="Genre" value="Drama">
+              <label for="genredrama">Drama</label>
+            </div>
+            
+            <div>
+              <input type="checkbox" id="genreaction" name="Genre" value="Action">
+              <label for="genreaction">Action</label>
+            </div>
+            
+            <div>
+              <input type="checkbox" id="genreMystery" name="Genre" value="Mystery">
+              <label for="genreMystery">Mystery</label>
+            </div>
+            
+            <div>
+              <input type="checkbox" id="genreRomance" name="Genre" value="Romance">
+              <label for="genreRomance">Romance</label>
+            </div>
+            
+            <div>
+              <input type="checkbox" id="genreHorror" name="Genre" value="Horror">
+              <label for="genreHorror">Horror</label>
+            </div>
+            
+            <div>
+              <input type="checkbox" id="genreFantasy" name="Genre" value="Fantasy">
+              <label for="genreFantasy">Fantasy</label>
+            </div>
+            
+            <div>
+              <input type="checkbox" id="genreSci-fi" name="Genre" value="Sci-fi">
+              <label for="genreSci-fi">Sci-fi</label>
+            </div>
+            
+            <div>
+                <label>Do you want personalized movie recommendations?</label>
+            </div>
+            
+            <div>
+              <input type="radio" id="movierecom1" name="movierecom" value="Yes">
+              <label for="movierecom1">Yes</label>
+            </div>
+            
+            <div>
+              <input type="radio" id="movierecom2" name="movierecom" value="No">
+              <label for="movierecom2">No</label>
+            </div>
+            
+            <div>
+                <label>Do you want food recommendations when buying a ticket?</label>
+            </div>
+            
+            <div>
+              <input type="radio" id="food1" name="food" value="Yes">
+              <label for="food1">Yes</label>
+            </div>
+            
+            <div>
+              <input type="radio" id="food2" name="food" value="No">
+              <label for="food2">No</label>
+            </div>
+            
+            <div>
+                <label for="watchMenu">How do you watch movies?</label>
+                
+                <select name="watchMenu" id="watchMenu">
+                    <option value="At home" selected="selected">At home</option>
+                    <option value="In theaters">In theaters</option>
+                    <option value="Both">Both</option>
+                    <option value="None">None</option>
+                </select>
+            </div>
+        </fieldset>
+        
+        <fieldset class="marginBot">
+            <div class="buttonsContainer">
+              <input type="submit" name="create" value="Create Account" class="buttons">
+              <input type="reset" name="reset" value="Reset" class="buttons">
+            </div>
+        </fieldset>
+      </form>
+    </main>
+    
+    
+    <footer>
+        <div class="marginBot">
+          <a href="#top">Back to top</a> <br>
+          <a href="sitemap.html">Sitemap</a>
+        </div>
+        <p>
+            Author: Adrian Tumbev <br>
+            Contact: <a href="t00306260@mymtu.ie">t00306260@mymtu.ie </a> <br>
+            Last updated:04/12/2026
+        </p>
+        <h3>Unema&copy;</h3>
+    </footer>
+  </body>
+</html>
